@@ -1,0 +1,1 @@
+NAMD_3.0.3_Linux-x86_64-multicore-CUDA.tar.gz filter=lfs diff=lfs merge=lfs -text
